@@ -46,7 +46,7 @@ Drop Rate from Random Packs: -
 - Killing a mob when the timer is 30 seconds or less resets the timer to 30 seconds.
 - Upon respawn, if a mob enters within a 16-block radius, the timer starts.
     
-    ### Reverse Effect
+    ### Reversed Effect
     
     - Killing a mob reduces the timer by 1-5 seconds, regardless of remaining time.
     - When the timer reaches 0, it summons lightning to strike nearby mobs, dealing damage.
@@ -55,7 +55,7 @@ Drop Rate from Random Packs: -
 
 - You cannot sleep in beds.
     
-    ### Reverse Effect
+    ### Reversed Effect
     
     - Cannot sleep in beds.
 
@@ -63,7 +63,7 @@ Drop Rate from Random Packs: -
 
 - Every 10 seconds, Max Health -1 or Health -1.
     
-    ### Reversal Effect
+    ### Reversed Effect
     
     - Every 10 seconds, 50% chance to gain Max Health +2.
 
@@ -72,7 +72,7 @@ Drop Rate from Random Packs: -
 - While stationary, attempts “suicide”. This “suicide” takes 5 seconds.
 - Upon respawn, a 15-second grace period is granted. During this time, the effect does not activate.
     
-    ### Reverse Effect
+    ### Reversed Effect
     
     - After 5 seconds of inactivity, instead of suicide, gains the same effect as possessing one “Sloth”.
 
