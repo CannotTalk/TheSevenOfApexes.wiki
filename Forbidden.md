@@ -78,9 +78,10 @@ Drop Rate from Random Packs: -
 
 ## 9. Heart of the Abyss
 
-- Enhances the user based on the number of Forbidden-grade items they possess (excluding Heart of the Abyss and Reversal Artifact).
+- Enhances the user based on the number of Forbidden-grade items they possess (excluding "Heart of the Abyss" and "Reversal Artifact").
+- It does not appear from "Pandora's Box" and can only be obtained through the ritual.
 
 ## 10. Reversal Artifact
-
 - This item activates its effect when placed in the top row of the inventory.
 - All Forbidden-grade items will activate their **“Reversed Effects”** instead of their normal effects.
+- It does not appear from "Pandora's Box" and can only be obtained through the ritual.
