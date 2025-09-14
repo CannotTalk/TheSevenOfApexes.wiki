@@ -1,6 +1,6 @@
 # Legendary
 
-# Drop Rate from Random Packs: -
+### Drop Rate from Random Packs: -
 
 - Grants the strongest effect among all rarities.
 - While it has no drawbacks, its drop rate is ridiculously low.
