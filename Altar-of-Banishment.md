@@ -1,0 +1,6 @@
+- The block that can remove forbidden-rarity items from your inventory
+- Place it, hold a “sacrifice” in your off-hand, and right-click this block to randomly remove one forbidden-tier item.
+- The following items can be used as “sacrifices”:
+    - Legendary Pack: 1
+    - Epic Pack: 7
+- It can be destroyed, but no items will drop regardless of the tool used to break it.
