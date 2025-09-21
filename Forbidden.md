@@ -30,7 +30,7 @@ Drop Rate from Random Packs: -
     ### Reversed Effect
     
     - Your jump height is multiplied by (X+1). X is the number of Earthbound Curses you possess.
-    - Your fall damage is always reduced to 1.
+    - Your fall damage is always set to 1.
 
 ## 4. Taunting Beacon
 
